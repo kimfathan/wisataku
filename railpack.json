@@ -1,5 +1,3 @@
 {
-    "packages": {
-        "php": "8.4"
-    }
+    "provider": "php"
 }
